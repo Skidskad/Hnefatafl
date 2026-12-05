@@ -1,0 +1,63 @@
+/**
+boardUi buttons styles
+ */
+.board-button {
+    -fx-background-color: transparent;
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-border-color: black;
+    -fx-border-width: 2;
+}
+.board-button:hover {
+    -fx-opacity: 0.75;
+}
+
+.rtm-button {
+    -fx-background-color: transparent;
+    -fx-effect: dropshadow(gaussian, rgba(192, 35, 231, 0.58), 10, 0.0, 0, 0);
+    -fx-text-fill: #c023e7;
+    -fx-font-family: "Bell MT";
+    -fx-font-size: 26;
+}
+.rtm-button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(192, 35, 231, 1), 30, 0.5, 0, 0);
+}
+
+.play-again-button{
+    -fx-background-color: transparent;
+    -fx-effect: dropshadow(gaussian, rgba(4, 255, 21, 0.58), 10, 0.0, 0, 0); /* Normal state glow */
+    -fx-text-fill: #04ff15;
+    -fx-font-family: "Bell MT";
+    -fx-font-size: 20;
+}
+.play-again-button:hover{
+    -fx-effect: dropshadow(gaussian, rgba(4, 255, 21, 1), 30, 0.5, 0, 0);
+}
+
+/**
+startFrame buttons styles
+ */
+.game-mode-button{
+    -fx-background-color: transparent;
+}
+.game-mode-button:hover {
+    -fx-effect: innershadow(gaussian, rgba(199, 16, 16, 0.95), 17, 0.5, 0, 3);
+}
+
+/**
+difficultySelection buttons styles
+ */
+.difficulty-button {
+    -fx-background-color: transparent;
+}
+.easy-hover-effect:hover {
+    -fx-effect: innershadow(gaussian, rgba(7, 194, 70, 0.95), 17, 0.5, 0, 3);
+}
+
+.medium-hover-effect:hover {
+    -fx-effect: innershadow(gaussian, rgba(223, 159, 11, 0.95), 17, 0.5, 0, 3);
+}
+
+.hard-hover-effect:hover {
+    -fx-effect: innershadow(gaussian, rgba(199, 16, 16, 0.95), 17, 0.5, 0, 3);
+}

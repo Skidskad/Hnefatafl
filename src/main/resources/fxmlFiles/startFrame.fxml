@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.Glow?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="809.0" prefWidth="910.0" style="-fx-background-image: url('/pictures/norse2.jpg');" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.StartFrameController">
+   <children>
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="231.0" layoutY="67.0" text="Welcome To Hnefatafl" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font name="Bell MT" size="48.0" />
+         </font>
+         <effect>
+            <Glow />
+         </effect></Label>
+      <Button fx:id="local1V1" alignment="CENTER" contentDisplay="CENTER" layoutX="262.0" layoutY="227.0" mnemonicParsing="false" prefHeight="91.0" prefWidth="388.0" style="-fx-background-image: url('pictures/stoneBackground.jpg');" styleClass="game-mode-button" text="Local 1 vs 1" textAlignment="CENTER">
+         <font>
+            <Font name="Bell MT" size="36.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="0.8674242424242424" endY="1.0" startX="0.8636363482836522" startY="0.916666668472868">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.7686274647712708" green="0.027450980618596077" blue="0.027450980618596077" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Button>
+      <Button fx:id="PvC" alignment="CENTER" contentDisplay="CENTER" layoutX="262.0" layoutY="352.0" mnemonicParsing="false" prefHeight="91.0" prefWidth="388.0" style="-fx-background-image: url('/pictures/stoneBackground.jpg');" styleClass="game-mode-button" text="Player vs Computer" textAlignment="CENTER">
+         <font>
+            <Font name="Bell MT" size="36.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="0.8674242424242424" endY="1.0" startX="0.8636363482836522" startY="0.916666668472868">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.7686274647712708" green="0.027450980618596077" blue="0.027450980618596077" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Button>
+      <Button fx:id="exit" layoutX="191.0" layoutY="737.0" mnemonicParsing="false" prefHeight="54.0" prefWidth="504.0" style="-fx-background-color: transparent;" styleClass="rtm-button" text="EXIT" textFill="#c023e7">
+         <font>
+            <Font name="Bell MT" size="26.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
